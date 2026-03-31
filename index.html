@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vicka Company | Elegância e Legado</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        /* Variáveis de Cor - Deep Autumn Palette */
+        :root {
+            --bg-color: #F9F7F2; /* Creme suave */
+            --primary-dark: #2D2A26; /* Cinza grafite profundo */
+            --accent-gold: #B58B4C; /* Dourado queimado */
+            --text-main: #4A4540;
+            --white: #ffffff;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            line-height: 1.6;
+        }
+
+        h1, h2, h3 {
+            font-family: 'Playfair Display', serif;
+            color: var(--primary-dark);
+        }
+
+        /* Header */
+        header {
+            padding: 2rem;
+            text-align: center;
+            background: var(--white);
+            border-bottom: 1px solid #eee;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .logo {
+            font-size: 2.5rem;
+            letter-spacing: 4px;
+            text-transform: uppercase;
+            font-weight: 700;
+        }
+
+        nav {
+            margin-top: 1rem;
+        }
+
+        nav a {
+            margin: 0 15px;
+            text-decoration: none;
+            color: var(--primary-dark);
+            font-weight: 400;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        /* Hero Section */
+        .hero {
+            height: 80vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            background: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url('https://images.unsplash.com/photo-1487222477894-8943e31ef7b2?auto=format&fit=crop&q=80&w=1600') center/cover;
+            color: var(--white);
+            padding: 0 20px;
+        }
+
+        .hero-content h1 {
+            color: var(--white);
+            font-size: 3.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .cta-button {
+            display: inline-block;
+            margin-top: 2rem;
+            padding: 12px 35px;
+            background-color: var(--accent-gold);
+            color: var(--white);
+            text-decoration: none;
+            font-weight: 600;
+            border-radius: 2px;
+            transition: 0.3s;
+        }
+
+        .cta-button:hover {
+            background-color: var(--primary-dark);
+        }
+
+        /* Seção Sobre / Manifesto */
+        .manifesto {
+            padding: 5rem 10%;
+            text-align: center;
+            background-color: var(--white);
+        }
+
+        .manifesto h2 {
+            font-size: 2rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .manifesto p {
+            max-width: 800px;
+            margin: 0 auto;
+            font-style: italic;
+            font-size: 1.1rem;
+        }
+
+        /* Grid de Produtos */
+        .products {
+            padding: 5rem 5%;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 3rem;
+            font-size: 2rem;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .product-card {
+            background: var(--white);
+            padding: 10px;
+            text-align: center;
+            transition: transform 0.3s;
+        }
+
+        .product-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .product-card img {
+            width: 100%;
+            height: 350px;
+            object-fit: cover;
+            margin-bottom: 15px;
+        }
+
+        .product-card h3 {
+            font-size: 1.2rem;
+            margin-bottom: 5px;
+        }
+
+        .price {
+            color: var(--accent-gold);
+            font-weight: 600;
+        }
+
+        /* Footer */
+        footer {
+            background: var(--primary-dark);
+            color: var(--bg-color);
+            padding: 3rem 5%;
+            text-align: center;
+        }
+
+        .footer-logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+        }
+
+        @media (max-width: 768px) {
+            .hero-content h1 { font-size: 2.2rem; }
+            nav a { display: block; margin: 10px 0; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">Vicka Co.</div>
+        <nav>
+            <a href="#">Início</a>
+            <a href="#colecao">Coleção</a>
+            <a href="#nossa-historia">Nossa História</a>
+            <a href="#">Contato</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>O Poder da Elegância</h1>
+            <p>Vista-se para o sucesso que você já conquistou.</p>
+            <a href="#colecao" class="cta-button">Ver Lançamentos</a>
+        </div>
+    </section>
+
+    <section id="nossa-historia" class="manifesto">
+        <h2>Honrando Raízes</h2>
+        <p>"Inspirada pelo legado de Marovica, a Vicka Company nasceu para vestir mulheres que comandam o seu destino com sofisticação e autoridade."</p>
+    </section>
+
+    <section id="colecao" class="products">
+        <h2 class="section-title">Essenciais da Temporada</h2>
+        <div class="grid">
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1548142813-c348350df52b?auto=format&fit=crop&q=80&w=500" alt="Blazer Alfaiataria">
+                <h3>Blazer Executive Oliva</h3>
+                <p class="price">R$ 489,00</p>
+            </div>
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?auto=format&fit=crop&q=80&w=500" alt="Pantaloa Clássica">
+                <h3>Pantalona High Office</h3>
+                <p class="price">R$ 359,00</p>
+            </div>
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1598554747436-c9293d6a588f?auto=format&fit=crop&q=80&w=500" alt="Camisa Seda">
+                <h3>Camisa Marô em Seda</h3>
+                <p class="price">R$ 299,00</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-logo">Vicka Company</div>
+        <p>&copy; 2026. Feito para mulheres ambiciosas.</p>
+        <p>Goiânia, Brasil.</p>
+    </footer>
+
+</body>
+</html>
